@@ -1,4 +1,4 @@
-# Configuração do projeto
+## :inbox_tray: Instalação e Execução
 
 ### 1. Clonar o repositório
 
